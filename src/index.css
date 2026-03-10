@@ -1,0 +1,39 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@layer base {
+  body {
+    @apply bg-[#fdfcfb] text-stone-900 transition-colors duration-300;
+  }
+
+  html.dark body {
+    @apply bg-stone-950 text-stone-100;
+  }
+}
+
+.markdown-body {
+  @apply prose prose-stone max-w-none dark:prose-invert font-serif leading-relaxed transition-colors duration-300;
+}
+
+.group {
+  position: relative;
+}
+
+.group::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  height: 1px;
+  width: 0;
+  background-color: black; /* light mode underline */
+  transition: width 0.3s, background-color 0.3s;
+}
+
+html.dark .group::after {
+  background-color: white; /* dark mode underline */
+}
+
+.group:hover::after {
+  width: 100%;
+}

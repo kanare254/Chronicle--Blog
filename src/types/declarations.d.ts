@@ -1,0 +1,1 @@
+declare module 'lowlight/lib/core';

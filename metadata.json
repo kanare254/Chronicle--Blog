@@ -1,0 +1,5 @@
+{
+  "name": "Chronicle Blog",
+  "description": "A full-stack editorial blog platform with Markdown support, comments, and an admin dashboard.",
+  "requestFramePermissions": []
+}
